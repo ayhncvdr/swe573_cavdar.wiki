@@ -32,30 +32,55 @@
 <img width="847" alt="Screen Shot 2023-03-14 at 00 27 22" src="https://user-images.githubusercontent.com/73463728/224841708-0d20c657-78ac-4b7c-8cd9-f8d7dde820f4.png">
 
 # Requirements
-* The app should work on a web browser.
-* The app should be reliable and available to users at all times.
-* The app should allow users to upload and share memories accurately without data loss or corruption.
+
+* The app should be accessible via a web browser.
+
+* The app must be dependable and accessible to users at all times.
+
+* The software should allow users to upload and exchange memories without data loss or corruption correctly.
+
 * The app should provide accurate search results based on user queries.
-* The app should allow users to search for memories by various criteria, such as keywords, location, and tags.
-* The app should have a feature for users to comment and react to other users' memories.
-* The app should allow users to edit or modify memories after they have been shared.
-* The app should provide a user-friendly interface for viewing and interacting with shared memories.
-* The app should support other file formats for shared memories, such as photos and text.
-* The app should have a feature to allow users to give feedback on shared memories, such as liking or commenting.
-* The app should have a feature to allow users to follow other users, such as friends or family members, to share memories.
-* The app should allow users to track when a memory post was created or shared.
-* The app should provide search functionality to help users find specific memories.
-* The app should have a function for editing the account's username, photo, etc.
-* The app should allow users to add location data to their memories
-* The memory page should open when the user clicks on other people's memory.
-* The users shall be able to add categories to the memories.
-* The users shall be able to filter the stories.
-* The users shall be able to filter by title.
-* The users shall be able to filter by username.
-* The users shall be able to filter by category.
-* The users shall be able to filter by location.
-* The users shall be able to filter by the date.
-* The users shall be able to see all user memories other users share.
-* The users shall be able to see all user memories shared by followed users.
-* The password should be at least eight characters.
-* The users shall be able to change the user password.
+
+* The app should allow users to search for memories based on various parameters, including keywords, location, and tags.
+
+* The app should allow users to remark on and respond to other users recollections.
+
+* The app should allow users to edit or amend previously shared memories.
+
+* The app's interface for viewing and engaging with shared memories should be simple.
+
+* The app should allow users to share their memories with other file formats, such as images and text.
+
+* The app should have a function that allows users to provide feedback on shared memories by liking or commenting on them.
+
+* The app should allow users to follow other users, such as friends or family members, to exchange memories.
+
+* The app should have a search capability to assist users in locating specific memories.
+
+* The app should provide a feature for altering the account's username, picture, etc.
+
+* The app should enable users to save location information to their memory.
+
+* The memory page should open when the user clicks on other people's memories.
+
+* Users should be able to categorize their memories.
+
+* The tales must be filterable by the users.
+
+* Users should be able to filter results by title.
+
+* Users should be able to filter results by username.
+
+* Users should be able to filter results by category.
+
+* Users should be able to filter based on their location.
+
+* Users should be able to filter by date.
+
+* Users should be able to see all user memories shared by other users.
+
+* Users should be able to view all user memories shared by followers.
+
+* The password must include at least eight characters.
+
+* The user password should be changeable by the users.
