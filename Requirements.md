@@ -18,8 +18,8 @@
 1. The users should be able to add a specific date to their stories.
 1. The users should be able to add a range of dates to their stories.
 1. The users should be able to add decade information to their stories.
-1. The users should be able to view all the users' stories in a list format on the discover page.
-1. The users should be able to view followed users' stories in a list format on the home page.
+1. The users should be able to view all the users' stories in a list format.
+1. The users should be able to view followed users' stories in a list format.
 1. The users should be able to sort the stories according to their upload time.
 1. The users should be able to sort the stories according to their like number.
 1. The users should be able to sort the stories according to their comment numbers.
@@ -34,7 +34,7 @@
 1. The users should be able to view all the comments on a separate page.
 1. The users should be able to view the number of likes for a story.
 1. The users should be able to view the users who liked the story.
-1. The users should be able to view the full story on a separate page by clicking the read more button.
+1. The users should be able to view the full story on a separate page.
 1. The users should be able to do an advanced search on a separate page.
 1. The users should be able to update their account information.
 1. The users should be able to log out from their accounts.
