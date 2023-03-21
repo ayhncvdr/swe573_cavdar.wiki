@@ -1,5 +1,3 @@
-# Requirements
-
 1. The system shall provide a web interface accessible via a web browser.
 1. The users should be able to access the website all the time.
 1. The users should be able to upload their stories without data loss or corruption.
