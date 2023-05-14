@@ -22,11 +22,6 @@
 1. The users should be able to sort the stories according to their upload time.
 1. The users should be able to sort the stories according to their like number.
 1. The users should be able to sort the stories according to their comment numbers.
-1. The users should be able to filter the stories according to their titles.
-1. The users should be able to filter the stories according to the username.
-1. The users should be able to filter the stories according to their tags.
-1. The users should be able to filter the stories according to their locations.
-1. The users should be able to filter the stories according to their time.
 1. The users should be able to create an account using their personal information, like name, surname, username, email, and password.
 1. The users should be able to log in to their accounts by entering their usernames and password.
 1. The users should be able to upload their pictures to their accounts.
