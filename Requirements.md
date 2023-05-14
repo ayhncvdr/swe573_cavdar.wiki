@@ -6,7 +6,6 @@
 1. The users should be able to search for stories based on tags.
 1. The users should be able to search for stories based on the story's title.
 1. The users should be able to comment on other users' stories.
-1. The users should be able to edit their memories.
 1. The users should be able to delete their memories.
 1. The users should be able to like other users' memories.
 1. The users should be able to follow other users.
