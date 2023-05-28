@@ -3,6 +3,7 @@
 1. The users should be able to upload their stories without data loss or corruption.
 1. The system shall provide accurate search results based on user queries.
 1. The users should be able to search for stories based on location.
+1. The users should be able to search for stories based on location radius selection.
 1. The users should be able to search for stories based on tags.
 1. The users should be able to search for stories based on the story's title.
 1. The users should be able to comment on other users' stories.
