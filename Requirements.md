@@ -29,9 +29,8 @@
 1. The users should be able to view the number of likes for a story.
 1. The users should be able to view the users who liked the story.
 1. The users should be able to view the full story on a separate page.
-1. The users should be able to do an advanced search on a separate page.
+1. The users should be able to search on any page.
 1. The users should be able to update their account information.
 1. The users should be able to log out from their accounts.
 1. The system shall provide a simple interface for viewing and uploading their stories.
-1. The system shall require a minimum password length of eight characters.
 1. The system shall protect user data.
